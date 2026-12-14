@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>FIAM portfólió</title>
+    <link rel="icon" type="image/png" href="képek/android-chrome-512x512.png" />
+    <link rel="stylesheet" href="portfolio.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container header-content">
+        <a href="#hero" class="logo">FIAMMMM<span>csapat</span></a>
+        <nav class="main-nav">
+          <ul>
+            <li><a href="#hero">Kezdőlap</a></li>
+            <li><a href="#csapat">Csapatunk</a></li>
+            <li><a href="#projektek">Projektek</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="hero" class="hero-section">
+        <div class="container hero-content">
+          <h1>Két srác, aki összerakja a weboldalad.</h1>
+          <p>
+            Nagyon bírjuk az IKT projektmunka órát, és szeretünk kódolni
+            HTML-ben, CSS-ben, PHP-ban meg Pythonban. (KÉPERNYŐKÉPEK KÉSZÍTÉSÉT
+            IS VÁLLALJUK ÍZIBE!)
+          </p>
+          <a href="#projektek" class="btn-primary">Munkáink csekkolása</a>
+        </div>
+      </section>
+
+      <section id="csapat" class="section">
+        <div class="container">
+          <h2 class="section-title">A 2 betyár, akik mindig balhéznak</h2>
+          <p class="section-subtitle">
+            Két jó rajos cintányér, akik muzsikusak a maffia mellett.
+          </p>
+
+          <div class="team-flex">
+            <div class="flip-card">
+              <input type="checkbox" id="flip-1" class="flip-checkbox" />
+              <div class="flip-inner">
+                <div class="team-card flip-front">
+                  <img
+                    src="képek/images.jpg"
+                    alt="Fazekas Benett"
+                    class="avatar"
+                  />
+                  <h3>Fazekas Benett</h3>
+                  <span class="role"
+                    >Projektnaplók, HTML/CSS design, GANTT-diagram</span
+                  >
+                  <p>
+                    Pontos, lényegre törő naplók, percre kiszámolt diagramok és
+                    jó design ötletek.
+                  </p>
+                  <label for="flip-1" class="btn-flip">Megfordítás</label>
+                </div>
+                <div class="team-card flip-back">
+                  <h3>Rólam bővebben</h3>
+                  <p>
+                    <strong>Mióta kódolok:</strong> 2024 óta nyomom a HTML-t és
+                    a CSS-t.
+                  </p>
+                  <p>
+                    <strong>Előző munkáim:</strong> Design segítség,
+                    projektnaplók, kisebb weboldalak.
+                  </p>
+                  <p>
+                    <strong>Erősségem:</strong> Átlátható tervezés és pontos
+                    diagramok.
+                  </p>
+                  <label for="flip-1" class="btn-flip">Vissza</label>
+                </div>
+              </div>
+            </div>
+
+            <div class="flip-card">
+              <input type="checkbox" id="flip-2" class="flip-checkbox" />
+              <div class="flip-inner">
+                <div class="team-card flip-front">
+                  <img
+                    src="képek/cig2.jpg"
+                    alt="Czimbolinetz Márk"
+                    class="avatar"
+                  />
+                  <h3>Czimbolinetz Márk</h3>
+                  <span class="role"
+                    >HTML, CSS, Python, Reszponzív oldalak, Képernyőképek</span
+                  >
+                  <p>
+                    Jól kinéző HTML-oldalak komoly CSS-sel összerakok bármit,
+                    ami kell.
+                  </p>
+                  <label for="flip-2" class="btn-flip">Megfordítás</label>
+                </div>
+                <div class="team-card flip-back">
+                  <h3>Rólam bővebben</h3>
+                  <p>
+                    <strong>Mióta kódolok:</strong> 2024 óta tanulok HTML-t és
+                    CSS-t.
+                  </p>
+                  <p>
+                    <strong>Előző munkáim:</strong> Visszaszámláló weboldal,
+                    Memory Match böngészős játék.
+                  </p>
+                  <p>
+                    <strong>Erősségem:</strong> Gyors oldalak, amik telefonon és
+                    gépen is jól futnak.
+                  </p>
+                  <label for="flip-2" class="btn-flip">Vissza</label>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="projektek" class="section bg-light">
+        <div class="container">
+          <h2 class="section-title">Elkészült Projektek</h2>
+          <p class="section-subtitle">Az eddigi közös balhézásaink legjava.</p>
+
+          <div class="projects-grid">
+            <article class="project-card">
+              <img
+                src="képek/VISSZA.png"
+                alt="Visszaszámláló"
+                class="project-img"
+              />
+              <div class="project-body">
+                <h3>Visszaszámláló</h3>
+                <p>
+                  Minden böngészőben és eszközön gond nélkül működő
+                  visszaszámláló.
+                </p>
+                <div class="tech-tags">
+                  <span class="badge">HTML</span>
+                  <span class="badge">CSS</span>
+                  <span class="badge">JS</span>
+                  <span class="badge">Reszponzív</span>
+                </div>
+                <a
+                  href="../visszaszamlalo/visszaszamlalo.html"
+                  target="_blank"
+                  class="btn-primary btn-full"
+                  >Megnézés</a
+                >
+              </div>
+            </article>
+
+            <article class="project-card">
+              <img src="képek/MEMO.png" alt="Memory" class="project-img" />
+              <div class="project-body">
+                <h3>Memory kártyajáték</h3>
+                <p>
+                  Egyszerű böngészős memóriajáték, ami minden eszközön jól
+                  működik.
+                </p>
+                <div class="tech-tags">
+                  <span class="badge">HTML</span>
+                  <span class="badge">CSS Animációk</span>
+                  <span class="badge">JS</span>
+                </div>
+                <a
+                  href="../memory/memory/memory.html"
+                  target="_blank"
+                  class="btn-primary btn-full"
+                  >Megnézés</a
+                >
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>
+          &copy; 2026 FIAMMMM Fejlesztőcsapat. Minden jog fenntartva a
+          cintányéroknak.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
