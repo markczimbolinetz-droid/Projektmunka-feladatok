@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="hu">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Memória Játék</title>
+    <link rel="stylesheet" href="memorty.css" />
+  </head>
+  <body>
+    <main>
+      <h1>FIAM memory játék</h1>
+
+      <div class="infok">
+        <div>Lépések: <span id="lepesek">0</span></div>
+        <div>Párok: <span id="parok">0</span>/8</div>
+      </div>
+
+      <div class="palya" id="palya"></div>
+      <button class="gomb" onclick="ujJatek()">Újrakezdés</button>
+      <div class="ablak" id="gyozelemAblak">
+        <div class="ablak-tartalom">
+          <h2>Gratulálok!</h2>
+          <p>
+            Megtaláltad az összes párt<span id="vegsoLepesek">0</span> lépésből!
+          </p>
+          <button class="gomb" onclick="ablakBezaras()">Bezárás</button>
+        </div>
+      </div>
+
+      <script src="memory.js"></script>
+    </main>
+  </body>
+</html>
